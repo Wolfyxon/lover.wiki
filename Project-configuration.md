@@ -33,3 +33,7 @@ version = "1.0"
 source = "src"
 build = "build"
 ```
+
+> [!WARNING]
+> Never store any files in `build` and absolutely do not set it to your project's directory (for example `.`) or your code might be deleted. 
+> This is a temporary folder meant only for build files.
