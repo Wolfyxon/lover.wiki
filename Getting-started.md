@@ -1,11 +1,12 @@
-# New project
+# Setting up a project
+## New
 Open the terminal in a directory where you keep your projects, then run:
 ```
 lover new NameOfYourProject
 ```
 This will create a template directory with a ready config, structure and a few template files.
 
-# Existing project
+## Existing
 Simply create a `lover.toml` file in your project's directory, then follow
 [project configuration](Project-configuration) to set it up.
 
@@ -29,3 +30,11 @@ source = "path/to/source/code" # if the source code is in the same directory, us
 build = "path/to/build/files"
 ```
 Refer to [project configuration](Project-configuration) for more details.
+
+# Installing required software
+Please see the [software page](Software).
+
+# Running your game
+```
+lover run
+```
