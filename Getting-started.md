@@ -17,8 +17,8 @@ Project
    |_ main.lua
    |_ (other stuff)...
 
-build
-|_ (temporary files and exported game)...
+|_ build
+  |_ (temporary files and exported game)...
 
 |_ lover.toml
 ```
