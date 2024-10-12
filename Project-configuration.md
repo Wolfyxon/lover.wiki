@@ -1,0 +1,35 @@
+# Getting started
+Project config is stored in `lover.toml` in the root directory of your project.
+Lover uses the [TOML format](https://toml.io/) for configuration files as it's very simple.
+
+## Essential parts
+Your config must always include `name` under `[package]`.
+```toml
+[package]
+name = "Cool Game"
+```
+
+# Fields
+## package
+`[package]` stores info about your game.
+This field is required and must contain `name`.
+
+```toml
+[package]
+name = "Cool Game"
+description = "A cool game I made"
+author = "Cool person"
+version = "1.0"
+```
+
+# directories
+`[directories]` stores locations to directories in your project required for Lover to work.
+
+- `source`: Game's code with `main.lua`
+- `build`: Temporary build files and exported project.
+
+```toml
+[directories]
+source = "src"
+build = "build"
+```
