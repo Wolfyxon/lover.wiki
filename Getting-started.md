@@ -28,3 +28,4 @@ if you want your project structure to be different, modify your `lover.toml`:
 source = "path/to/source/code" # if the source code is in the same directory, use "."
 build = "path/to/build/files"
 ```
+Refer to [project configuration](Project-configuration) for more details.
