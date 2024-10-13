@@ -1,3 +1,6 @@
+> [!NOTE]
+> If you're looking for help with global Lover configuration, see [configuration](Configuration).
+
 # Getting started
 Project config is stored in `lover.toml` in the root directory of your project.
 Lover uses the [TOML format](https://toml.io/) for configuration files as it's very simple.
