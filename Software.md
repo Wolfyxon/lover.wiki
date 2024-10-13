@@ -21,6 +21,7 @@ Required to build the Linux `.AppImage`.
 [Manual download](https://github.com/AppImage/appimagetool/releases)
 [AUR](https://aur.archlinux.org/packages/appimagetool-bin)
 
+<!--
 ## DevkitPro
 > [!NOTE]
 > Lover also supports the [LovePotion Bundler](https://bundle.lovebrew.org/) which will handle everything for you
@@ -39,3 +40,4 @@ To install DevkitPro, please read https://devkitpro.org/wiki/Getting_Started.
 #### 3dstools
 - `3dsxtool`
 - `smdhtool`
+-->
