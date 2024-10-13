@@ -10,7 +10,7 @@ This will create a template directory with a ready config, structure and a few t
 Simply create a `lover.toml` file in your project's directory, then follow
 [project configuration](Project-configuration) to set it up.
 
-## Structure
+### Structure
 Lover for default interprets the file structure like this:
 ```
 Project
