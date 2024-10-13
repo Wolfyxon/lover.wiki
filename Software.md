@@ -28,7 +28,7 @@ Required to build the Linux `.AppImage`.
 > 
 > However it's not guaranteed that this service will always be online. Please check if you can connect to https://bundle.lovebrew.org/
 > before submitting an issue.
-> You can also check [the official Discord server](https://discord.gg/FTuAk8RzZ8) if there are any current issues.
+> You can also check [the official LovePotion Discord server](https://discord.gg/FTuAk8RzZ8) if there are any current issues.
 
 To install DevkitPro, please read https://devkitpro.org/wiki/Getting_Started.
 
