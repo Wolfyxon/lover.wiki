@@ -10,7 +10,7 @@
 
 ```toml
 [build]
-always_zip = false
+zip = false
 sign = false
 ```
 
