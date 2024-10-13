@@ -17,6 +17,8 @@ sign = false
 ## software
 `[software]` contains paths to the software Lover 
 
+Also see the [software page](https://github.com/Wolfyxon/lover/wiki/Software).
+
 - `luac`: Lua compiler, used for parsing scripts
 - `appimage`: Used for creating the Linux `.AppImage` file
 - `wine`: Used for running Windows programs on Linux, required for `rcedit` to work on Linux.
