@@ -24,7 +24,10 @@ Required to build the Linux `.AppImage`.
 ## DevkitPro
 > [!NOTE]
 > Lover also supports the [LovePotion Bundler](https://bundle.lovebrew.org/) which will handle everything for you
-> without the need of **DevkitPro**, just the internet connection. However I'm not responsible for any problems related to it.
+> without the need of **DevkitPro**, just the internet connection.
+> 
+> However it's not guaranteed that this service will always be online. Please check if you can connect to https://bundle.lovebrew.org/
+> before submitting an issue.
 
 To install DevkitPro, please read https://devkitpro.org/wiki/Getting_Started.
 
