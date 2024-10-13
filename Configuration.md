@@ -1,6 +1,10 @@
 > [!NOTE]
 > If you're looking for help with the `lover.toml` file, see [project configuration](Project-configuration).
 
+The Lover configuration is stored in:
+- Linux, MacOS `~/.local/share/lover/config.toml`
+- Windows: `%appdata%\lover\config.toml`
+
 # Fields
 ## build
 `[build]` contains settings of the building process.
