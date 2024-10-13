@@ -19,6 +19,7 @@ sign = false
 
 Also see the [software page](https://github.com/Wolfyxon/lover/wiki/Software).
 
+- `love`: The Love2D binary. Used for running Love2D games.
 - `luac`: Lua compiler, used for parsing scripts
 - `appimage`: Used for creating the Linux `.AppImage` file
 - `wine`: Used for running Windows programs on Linux, required for `rcedit` to work on Linux.
@@ -28,6 +29,7 @@ Also see the [software page](https://github.com/Wolfyxon/lover/wiki/Software).
 
 ```toml
 [software]
+love = "love"
 luac = "luac"
 appimagetool = "appimagetool"
 smdhtool = "/opt/devkitpro/tools/bin/smdhtool"
