@@ -15,7 +15,7 @@ sign = false
 ```
 
 ## software
-`[software]` contains paths to the software Lover 
+`[software]` contains paths to the software used by Lover 
 
 Also see the [software page](https://github.com/Wolfyxon/lover/wiki/Software).
 
