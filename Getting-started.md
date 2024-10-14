@@ -35,6 +35,7 @@ Refer to [project configuration](Project-configuration) for more details.
 Please see the [software page](Software).
 
 # Running your game
+After you're done, you can finally test your game!
 ```
 lover run
 ```
