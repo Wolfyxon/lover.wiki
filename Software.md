@@ -41,3 +41,6 @@ To install DevkitPro, please read https://devkitpro.org/wiki/Getting_Started.
 - `3dsxtool`
 - `smdhtool`
 -->
+
+# OS
+Lover is officially supported on **Windows** and **Linux**, but it technically should work on other platforms it compiled from source.
