@@ -43,4 +43,6 @@ To install DevkitPro, please read https://devkitpro.org/wiki/Getting_Started.
 -->
 
 # OS
-Lover is officially supported on **Windows** and **Linux**, but it technically should work on other platforms it compiled from source.
+Lover is officially supported on **Windows** and **Linux**, but it technically should work on other platforms, if compiled from source.
+
+If you own an unsupported platform and are willing to test and maintain Lover support, I'd highly appreciate that!
