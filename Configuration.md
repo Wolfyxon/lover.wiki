@@ -20,7 +20,7 @@ sign = false
 ## run
 `[run]` contains settings of how the games a ran.
 
-> [!NOTE]
+> [!IMPORTANT]
 > These settings only affect games that are ran with `lover run`. They do **not** affect exported games.
 
 - `prime`: Will make the game run on the dedicated GPU, and thus faster. [Learn more](https://wiki.archlinux.org/title/PRIME)
