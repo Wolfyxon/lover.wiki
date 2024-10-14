@@ -17,12 +17,19 @@ name = "Cool Game"
 `[package]` stores info about your game.
 This field is required and must contain `name`.
 
+- `name`: Name of your project
+- `description`: Short description of your project
+- `author`: You!
+- `version`: Version of your project
+- `icon`: Path to the icon image
+
 ```toml
 [package]
 name = "Cool Game"
 description = "A cool game I made"
 author = "Cool person"
 version = "1.0"
+icon = "icon.png"
 ```
 
 # directories
