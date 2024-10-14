@@ -1,4 +1,15 @@
-# Runtime
+If you use Linux, most of those packages should be available in your distribution's package manager
+```
+sudo apt install package
+```
+```
+sudo pacman -S package
+```
+```
+sudo dnf install package
+```
+
+# Run time
 Software for testing your project.
 ## Love2D
 Required to run your project and the exported `.love` file.
