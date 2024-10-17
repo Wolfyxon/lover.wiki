@@ -38,8 +38,6 @@ Also see the [software page](https://github.com/Wolfyxon/lover/wiki/Software).
 - `love`: The Love2D binary. Used for running Love2D games.
 - `luac`: Lua compiler, used for parsing scripts
 - `appimage`: Used for creating the Linux `.AppImage` file
-- `wine`: Used for running Windows programs on Linux, required for `rcedit` to work on Linux.
-- `rcedit`: Used for editing `.exe` info. Requires `wine` on Linux.
 - `smdhtool`: Used for creating the `.smdh` app info file on the 3DS
 - `threedsxtool`: Used for creating the `.3dsx` executable file
 
