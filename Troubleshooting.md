@@ -6,3 +6,5 @@ This is intentional.
 
 # I have a problem with something else.
 Check the [issues](https://github.com/Wolfyxon/lover/issues?q=is%3Aissue+is%3Aclosed) or [open a new one](https://github.com/Wolfyxon/lover/issues/new).
+
+Feel free to ask! You may even contribute to the expansion of this page and help more users.
