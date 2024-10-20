@@ -1,3 +1,27 @@
+# Installation
+First, [download the latest release](https://github.com/Wolfyxon/lover/releases/latest) or build Lover from source.
+
+## Linux
+Give the `lover` binary execution perms:
+```
+chmod +x path/to/lover
+```
+#### Adding to a executable directory
+Put `lover` in any directory that's present in your `PATH` environment variable.
+
+It's `/bin` for default (you'll need root permissions to add lover there), but you can also add more directories by modifying your `.bashrc` file. 
+Simply add:
+```bash
+export PATH="/whatever/idk:$PATH"
+```
+for example:
+```bash
+export PATH="/home/coolperson/.local/bin"
+```
+
+## Windows
+TODO!
+
 # Setting up a project
 ## New
 Open the terminal in a directory where you keep your projects, then run:
