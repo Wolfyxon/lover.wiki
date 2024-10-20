@@ -32,6 +32,18 @@ version = "1.0"
 icon = "icon.png"
 ```
 
+# build
+`[build]` contains settings of how the project is built.
+> [!IMPORTANT]
+> It's not the same as `[build]` in the global config. See [build in lover configuration](https://github.com/Wolfyxon/lover/wiki/Configuration#build).
+
+- `default`: Default build targets, built when `lover build` is ran without any arguments.
+
+```toml
+[build]
+default = ["love", "win64", "linux"]
+```
+
 # directories
 `[directories]` stores locations to directories in your project required for Lover to work.
 
