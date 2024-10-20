@@ -1,3 +1,5 @@
+[Skip to project setup](#user-content-setting-up-a-project)
+
 # Installation
 First, [download the latest release](https://github.com/Wolfyxon/lover/releases/latest) or build Lover from source.
 
