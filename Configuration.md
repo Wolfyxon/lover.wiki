@@ -10,12 +10,11 @@ The Lover configuration is stored in:
 `[build]` contains settings of the building process.
 
 - `always_zip`: Should release targets that contain multiple files be zipped.
-- `sign`: Should release files be signed with `gpg`
+<!-- - `sign`: Should release files be signed with `gpg` -->
 
 ```toml
 [build]
 zip = false
-sign = false
 ```
 ## run
 `[run]` contains settings of how the games a ran.
