@@ -23,7 +23,7 @@ export PATH="/whatever/idk:$PATH"
 ```
 for example:
 ```bash
-export PATH="/home/coolperson/.local/bin"
+export PATH="/home/coolperson/.local/bin:$PATH"
 ```
 
 ## Windows
