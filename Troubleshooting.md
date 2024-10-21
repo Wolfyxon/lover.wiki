@@ -4,6 +4,11 @@ Build targets have a dependency system which will first build the required targe
 
 This is intentional and you should not worry about it.
 
+# *Failed to commit changes* when building for Windows
+RCEdit is known to fail on some Wine versions.
+
+You can try the [GloriousEggroll's Wine fork](https://github.com/GloriousEggroll/wine-ge-custom/releases).
+
 # I have a problem with something else.
 Check the [issues](https://github.com/Wolfyxon/lover/issues?q=is%3Aissue+is%3Aclosed) or [open a new one](https://github.com/Wolfyxon/lover/issues/new).
 
