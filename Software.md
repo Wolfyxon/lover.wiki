@@ -32,6 +32,18 @@ Required to build the Linux `.AppImage`.
 [Manual download](https://github.com/AppImage/appimagetool/releases)
 [AUR](https://aur.archlinux.org/packages/appimagetool-bin)
 
+## RCEdit
+Used for applying info to EXE files.
+
+[Download](https://github.com/electron/rcedit/releases/latest)
+
+## Wine
+(Only required for Linux)
+
+Required to run RCEdit as it's only a Windows program.
+
+Also see ['failed to commit changes' on the troubleshooting page](https://github.com/Wolfyxon/lover/wiki/Troubleshooting#failed-to-commit-changes-when-building-for-windows). You may encounter issues in RCEdit.
+
 <!--
 ## DevkitPro
 > [!NOTE]
