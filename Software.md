@@ -35,7 +35,16 @@ Required to build the Linux `.AppImage`.
 ## RCEdit
 Used for applying info to EXE files.
 
+In future this will most likely be replaced by an internal Lover feature.
+
 [Download](https://github.com/electron/rcedit/releases/latest)
+
+> [!IMPORTANT]
+> Unless you put RCEdit in a executable directory or modified your `PATH` variable, please add the RCEdit's location to the [Lover config file](https://github.com/Wolfyxon/lover/wiki/Configuration#software)
+```toml
+[software]
+rcedit = "whatever/somewhere/rcedit"
+```
 
 ## Wine
 (Only required for Linux)
