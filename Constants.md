@@ -1,4 +1,5 @@
 When your game is ran or build with Lover, you may access certain constants like the game's name or version defined in `lover.toml`.
+See [Project configuration](Project-configuration)
 
 ## Usage
 Use the `os.getenv` function.
