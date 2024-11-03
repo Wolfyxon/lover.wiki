@@ -19,6 +19,15 @@ print("Version:", version)
 - `LOVER_AUTHOR`: You
 - `LOVER_DESCRIPTION`: Description of your game
 
+## Best practices
+If your game is open source or developed by a larger team, it's recommended that you don't rely on those constants in a way that the game will crash without them.
+
+For example you can use
+```lua
+gameVersion = os.getenv("LOVER_VERSION") or "unknown"
+```
+so if the game is ran by another build tool or regular `love`, it will still work.
+
 ## How it works?
 ### In testing
 When you run `lover run`, all constants are passed to the `love` process as environment variables.
