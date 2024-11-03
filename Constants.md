@@ -1,5 +1,5 @@
 > [!WARNING]
-> This feature is still in development
+> This feature is still in development and is not implemented until `1.2`
 
 When your game is ran or build with Lover, you may access certain constants like the game's name or version defined in `lover.toml`.
 
