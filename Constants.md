@@ -27,7 +27,7 @@ For example you can use
 ```lua
 gameVersion = os.getenv("LOVER_VERSION") or "unknown"
 ```
-so if the game is ran by another build tool or regular `love`, it will still work.
+so if the game is ran by another tool or regular `love`, it will still work.
 
 ## How it works?
 ### In testing
