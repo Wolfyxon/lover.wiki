@@ -70,3 +70,5 @@ After you're done, you can finally test your game!
 ```
 lover run
 ```
+
+To see how to build your game, see [building](Building).
