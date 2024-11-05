@@ -34,4 +34,4 @@ See [the software page](https://github.com/Wolfyxon/lover/wiki/Software#rcedit).
 Unfortunately it's not currently possible to build the Linux AppImage on Windows natively. 
 You may use [WSL](https://learn.microsoft.com/en-us/windows/wsl/install) or a virtual machine and run Lover there.
 
-This issue should be solved in future updates.
+This issue should be solved in future updates with the use of an alternative format.
