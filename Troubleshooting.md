@@ -4,6 +4,11 @@ Lover currently doesn't support searching for `lover.toml` in parent directories
 
 See [project configuration](Project-configuration).
 
+# EXE is missing an icon and my details
+You need **RCEdit** to edit EXE files.
+
+See [RCedit on the software page](https://github.com/Wolfyxon/lover/wiki/Software#rcedit) and then rebuild your project.
+
 # *Failed to commit changes* when building for Windows
 RCEdit is known to fail on some Wine versions.
 
