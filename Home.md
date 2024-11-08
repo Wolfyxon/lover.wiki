@@ -6,7 +6,8 @@ Here you can find help on how to use and configure Lover.
 - [Getting started](Getting-started)
 - [Using Lover](Using-Lover)
 - [Project configuration](Project-configuration)
-- [Building](Building)
+- [[Building]]
+- [[Troubleshooting]]
 
 ## Useful sites
 - [Love2D](https://love2d.org/)
