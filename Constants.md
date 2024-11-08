@@ -49,6 +49,7 @@ Not released:
 TODO
 
 ## Best practices
+### Default values
 If your game is open source or developed by a larger team, it's recommended that you don't rely on those constants in a way that the game will crash without them.
 
 For example you can use
