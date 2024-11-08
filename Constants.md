@@ -5,7 +5,8 @@ See [Project configuration](Project-configuration)
 ## Usage
 Use the `os.getenv` function.
 
-For example
+## Example
+main.lua
 ```lua
 local name = os.getenv("LOVER_NAME")
 local author = os.getenv("LOVER_AUTHOR")
@@ -13,6 +14,18 @@ local version = os.getenv("LOVER_VERSION")
 
 print(name, "by", author)
 print("Version:", version)
+```
+lover.toml
+```toml
+[package]
+name = "Cool game"
+author = "Cool person"
+version = "1.0"
+```
+Output
+```
+Cool game by Cool Person
+Version: 1.0
 ```
 
 ## Available constants
