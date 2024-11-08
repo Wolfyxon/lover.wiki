@@ -20,6 +20,9 @@ print("Version:", version)
 - `LOVER_AUTHOR`: You
 - `LOVER_DESCRIPTION`: Description of your game
 
+Not released:
+- `LOVER_CONTEXT`: **"build"** or **"run"**. Used to check if the game is packaged or ran with `lover run`.
+
 ## Best practices
 If your game is open source or developed by a larger team, it's recommended that you don't rely on those constants in a way that the game will crash without them.
 
