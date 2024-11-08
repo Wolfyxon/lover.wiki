@@ -7,11 +7,6 @@ Skip to [the list of constants](#available-constants).
 ## Usage
 Use the `os.getenv` function.
 
-> [!IMPORTANT]
-> When the game is built, those constants are not treated like regular env variables.
-> They only work like this with `lover run`.
-> (Read more)[#]
-
 ## Example
 main.lua
 ```lua
@@ -43,6 +38,15 @@ Version: 1.0
 
 Not released:
 - `LOVER_CONTEXT`: **"build"** or **"run"**. Used to check if the game is packaged or ran with `lover run`.
+
+## Custom constants
+> [!IMPORTANT]
+> When the game is built, those constants are NOT treated like regular env variables, so passing things like `DRI_PRIME` won't have any effect, besides being readable by your game.
+> They only work like this with `lover run`.
+> 
+> [Read more](#how-it-works)
+
+TODO
 
 ## Best practices
 If your game is open source or developed by a larger team, it's recommended that you don't rely on those constants in a way that the game will crash without them.
