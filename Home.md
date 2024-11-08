@@ -9,6 +9,9 @@ Here you can find help on how to use and configure Lover.
 - [[Building]]
 - [[Troubleshooting]]
 
+## Features
+- [[Constants]]
+
 ## Useful sites
 - [Love2D](https://love2d.org/)
 - [LoveBrew](https://lovebrew.org/)
