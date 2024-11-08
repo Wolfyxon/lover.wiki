@@ -2,8 +2,15 @@ When your game is ran or build with Lover, you may access certain constants like
 
 See [Project configuration](Project-configuration)
 
+Skip to [the list of constants](#available-constants).
+
 ## Usage
 Use the `os.getenv` function.
+
+> [!IMPORTANT]
+> When the game is built, those constants are not treated like regular env variables.
+> They only work like this with `lover run`.
+> (Read more)[#]
 
 ## Example
 main.lua
