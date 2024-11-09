@@ -21,7 +21,7 @@ In future updates, all targets should be fully featured on all platforms.
 
 | Target           | Natively available on | Builds without extra software | Fully featured without extra software | 
 |------------------|-----------------------|-------------------------------|---------------------------------------|
-| `linux`          | Linux                 | ✅                            | ✅                                     |
+| `linux`          | Linux                 | ❌                            | ✅                                     |
 | `win64`, `win32` | Linux, Windows        | ✅                            | ❌                                     |
 | `love`           | Linux, Windows        | ✅                            | ✅                                     |
 
