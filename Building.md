@@ -17,7 +17,7 @@ lover target
 # Support
 You may need additional software to build some targets or include all of their features.
 
-| Target           | Natively available on | Needed software | Optional software for all features | 
+| Target           | Builds natively on    | Needed software | Optional software for all features | 
 |------------------|-----------------------|-------------------------------|---------------------------------------|
 | `linux`          | ✅ All platforms      | ✅ None                       | ✅ Fully featured                      |
 | `win64`, `win32` | ✅ All platforms      | ✅ None                        | [RCEdit](Software#rcedit)             |
