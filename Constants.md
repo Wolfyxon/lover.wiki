@@ -35,9 +35,8 @@ Version: 1.0
 - `LOVER_NAME`: Name of your game
 - `LOVER_AUTHOR`: You
 - `LOVER_DESCRIPTION`: Description of your game
-
-Not released:
 - `LOVER_CONTEXT`: **"build"** or **"run"**. Used to check if the game is packaged or ran with `lover run`.
+- `LOVER_TIMESTAMP`: Epoch UNIX timestamp of when the game was built or ran by `lover run`.
 
 ## Custom constants
 > [!IMPORTANT]
@@ -46,7 +45,12 @@ Not released:
 > 
 > [Read more](#how-it-works)
 
-TODO
+You can see how to include custom environment variables in [the project configuration](Project-configuration#env).
+
+You can also do
+```
+SOME_ENV_VARIABLE=test lover run
+```
 
 ## Best practices
 ### Default values
