@@ -2,6 +2,10 @@ Welcome to the **Lover** wiki!
 
 Here you can find help on how to use and configure Lover.
 
+> [!IMPORTANT]
+> The wiki only applies to the latest version.
+> Make sure you are using the [latest Lover version](https://github.com/Wolfyxon/lover/releases/latest).
+
 ## For newcomers
 - [Getting started](Getting-started)
 - [Using Lover](Using-Lover)
