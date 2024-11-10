@@ -15,15 +15,13 @@ You can view all targets by using
 lover target
 ```
 # Support
+You may need additional software to build some targets or include all of their features.
 
-Currently the Linux AppImage is only able to be built on Linux, as `appimagetool` is only available there.
-In future updates, all targets should be fully featured on all platforms. 
-
-| Target           | Natively available on | Builds without extra software | Fully featured without extra software | 
+| Target           | Natively available on | Needed software | Optional software for all features | 
 |------------------|-----------------------|-------------------------------|---------------------------------------|
-| `linux`          | Linux                 | ❌                            | ✅                                     |
-| `win64`, `win32` | Linux, Windows        | ✅                            | ❌                                     |
-| `love`           | Linux, Windows        | ✅                            | ✅                                     |
+| `linux`          | ✅ All platforms      | ✅ None                       | ✅ Fully featured                      |
+| `win64`, `win32` | ✅ All platforms      | ✅ None                        | [RCEdit](Software#rcedit)             |
+| `love`           | ✅ All platforms      | ✅ None                        | ✅ Fully featured                     |
 
 ## Building for Windows
 The app itself will build and run the game properly, but to edit details of the EXE file (such as the icon), you will need [RCEdit](https://github.com/electron/rcedit) (and [Wine](https://www.winehq.org/) on Linux).
