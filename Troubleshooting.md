@@ -14,6 +14,8 @@ RCEdit is known to fail on some Wine versions.
 
 You can try the [GloriousEggroll's Wine fork](https://github.com/GloriousEggroll/wine-ge-custom/releases).
 
+RCEdit can also sometimes fail randomly, swapping wine versions and running them both can fix that, since the wine config usually gets updated in that case.
+
 I don't think there's anything that can be done within Lover to fix that, except implementing the EXE editing feature directly into Lover instead of relying on 3rd party tools.
 
 [See how to change wine and rcedit location](https://github.com/Wolfyxon/lover/wiki/Configuration#software)
