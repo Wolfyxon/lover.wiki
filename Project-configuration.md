@@ -32,7 +32,7 @@ version = "1.0"
 icon = "icon.png"
 ```
 
-# build
+## build
 `[build]` contains settings of how the project is built.
 > [!IMPORTANT]
 > It's not the same as `[build]` in the global config. See [build in lover configuration](https://github.com/Wolfyxon/lover/wiki/Configuration#build).
@@ -44,7 +44,7 @@ icon = "icon.png"
 default = ["love", "win64", "linux"]
 ```
 
-# directories
+## directories
 `[directories]` stores locations to directories in your project required for Lover to work.
 
 - `source`: Game's code with `main.lua`
@@ -59,3 +59,30 @@ build = "build"
 > [!WARNING]
 > Never store any files in `build` and absolutely do not set it to your project's directory (for example `.`) or your code might be deleted. 
 > This is a temporary folder meant only for build files.
+>
+> Lover has some basic config checking to prevent such situation, but you should still be careful.
+
+## Env
+`[env]` contains custom environment variables.
+
+- `global`: Always applied
+- `build`: Applied on build
+- `run`: Applied on `lover run`
+
+```toml
+[env]
+global = { pants = "my pants" }
+run = { i = "am about to poop" }
+build = { i = "pooped" }
+```
+[Learn more](Constants).
+
+## Run
+`[run]` contains test run settings.
+
+- `default_args`: Default arguments given if none are specified after `lover run`
+
+```toml
+[run]
+default_args = ["hi", "--mode=debug", "--scene=game"]
+```
