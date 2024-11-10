@@ -26,12 +26,6 @@ It's useful, but not required to run or build your game, as it can simply skip t
 # Build time
 Software for building your project.
 
-## AppImageTool
-Required to build the Linux `.AppImage`.
-
-[Manual download](https://github.com/AppImage/appimagetool/releases)
-[AUR](https://aur.archlinux.org/packages/appimagetool-bin)
-
 ## RCEdit
 Used for applying info to EXE files.
 
