@@ -27,6 +27,6 @@ Build targets have a dependency system which will first build the required targe
 This is intentional and you should not worry about it.
 
 # I have a problem with something else.
-Check the [issues](https://github.com/Wolfyxon/lover/issues?q=is%3Aissue+is%3Aclosed) or [open a new one](https://github.com/Wolfyxon/lover/issues/new).
+Check the [issues](https://github.com/Wolfyxon/lover/issues) or [open a new one](https://github.com/Wolfyxon/lover/issues/new).
 
 Feel free to ask! You may even contribute to the expansion of this page and help more users.
