@@ -50,12 +50,29 @@ appimagetool = "appimagetool"
 wine = "wine"
 rcedit = "idk/somewhere/rcedit"
 smdhtool = "/opt/devkitpro/tools/bin/smdhtool"
-threedsxtool = "/opt/devkitpro/tools/bin/3dsxtool"
-threedslink = "/opt/devkitpro/tools/bin/3dslink"
+n3dsxtool = "/opt/devkitpro/tools/bin/3dsxtool"
+n3dslink = "/opt/devkitpro/tools/bin/3dslink"
 ```
 
-### Why not `3dsxtool`, but `threedsxtool` and so on?
+### Why not `3dsxtool`, but `n3dsxtool` and so on?
 Rust (programming language used by Lover) doesn't support using numbers as the first character of identifiers and 
 will throw an error otherwise. The configuration is stored in a **struct** which uses identifiers instead of string fields.
+
+```rs
+pub struct Software {
+    // ... other stuff 
+
+    #[serde(default = "Software::default_3dslink")]
+    pub n3dslink: String
+}
+```
+```rs
+pub struct Software {
+    // ... other stuff 
+
+    #[serde(default = "Software::default_3dslink")]
+    pub 3dslink: String // Error: identifiers cannot start with a number
+}
+```
 
 Nerdy stuff.
