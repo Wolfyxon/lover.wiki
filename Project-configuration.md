@@ -70,10 +70,14 @@ build = "build"
 - `run`: Applied on `lover run`
 
 ```toml
-[env]
-global = { pants = "my pants" }
-run = { i = "am about to poop" }
-build = { i = "pooped" }
+[env.global]
+pants = "my pants" 
+
+[env.run]
+i = "am about to poop" 
+
+[env.build]
+i = "pooped"
 ```
 [Learn more](Constants).
 
