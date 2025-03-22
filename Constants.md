@@ -26,7 +26,7 @@ version = "1.0"
 ```
 Output
 ```
-Cool game by Cool Person
+Cool game by Cool person
 Version: 1.0
 ```
 
