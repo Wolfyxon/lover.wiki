@@ -10,9 +10,9 @@ Use the `os.getenv` function.
 ## Example
 main.lua
 ```lua
-local name = os.getenv("LOVER_NAME")
-local author = os.getenv("LOVER_AUTHOR")
-local version = os.getenv("LOVER_VERSION")
+local name = os.getenv("LOVER_PKG_NAME")
+local author = os.getenv("LOVER_PKG_AUTHOR")
+local version = os.getenv("LOVER_PKG_VERSION")
 
 print(name, "by", author)
 print("Version:", version)
