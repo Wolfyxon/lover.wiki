@@ -31,10 +31,10 @@ Version: 1.0
 ```
 
 ## Available constants
-- `LOVER_VERSION`: Version of your game
-- `LOVER_NAME`: Name of your game
-- `LOVER_AUTHOR`: You
-- `LOVER_DESCRIPTION`: Description of your game
+- `LOVER_PKG_VERSION`: Version of your game
+- `LOVER_PKG_NAME`: Name of your game
+- `LOVER_PKG_AUTHOR`: You
+- `LOVER_PKG_DESCRIPTION`: Description of your game
 - `LOVER_CONTEXT`: **"build"** or **"run"**. Used to check if the game is packaged or ran with `lover run`.
 - `LOVER_TIMESTAMP`: Epoch UNIX timestamp of when the game was built or ran by `lover run`.
 
