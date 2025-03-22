@@ -45,12 +45,13 @@ Version: 1.0
 > 
 > [Read more](#how-it-works)
 
-You can see how to include custom environment variables in [the project configuration](Project-configuration#env).
+**See how to include custom environment variables in [the project configuration](Project-configuration#env).**
 
 You can also do
 ```
 SOME_ENV_VARIABLE=test lover run
 ```
+if you want to temporarily set an env variable, but it won't persist if you remove if from the command or build your game.
 
 ## Best practices
 ### Default values
