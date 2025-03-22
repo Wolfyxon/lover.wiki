@@ -59,7 +59,7 @@ If your game is open source or developed by a larger team, it's recommended that
 
 For example you can use
 ```lua
-gameVersion = os.getenv("LOVER_VERSION") or "unknown"
+gameVersion = os.getenv("LOVER_PKG_VERSION") or "unknown"
 ```
 so if the game is ran by another tool or regular `love`, it will still work.
 
