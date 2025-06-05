@@ -18,7 +18,8 @@ name = "Cool Game"
 This field is required and must contain `name`.
 
 - `name`: Name of your project
-- `description`: Short description of your project
+- `display_name`: Display name that appears in the task manager on Windows
+- `description`: Short description of your project (currently unused) 
 - `author`: You!
 - `version`: Version of your project
 - `icon`: Path to the icon image
