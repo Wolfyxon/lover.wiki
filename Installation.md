@@ -45,7 +45,8 @@ Click **New** and type the location of the **folder** where you put `lover.exe`
 
 ![Path variable window](https://github.com/user-attachments/assets/c7364bd3-497e-4d90-af6e-62bbf0d99f39)
 
-Open the **Command Prompt** (cmd) or PowerShell and type `lover` to see if it works.
+Open the **Command Prompt** (cmd) or **PowerShell** and type `lover` to see if it works.
 
 ![cmd](https://github.com/user-attachments/assets/5d6fec9b-50a6-42bc-8a9f-71539c538e48)
 
+And you should be good to go!
