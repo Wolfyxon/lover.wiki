@@ -6,7 +6,7 @@ If it's not and you're willing to test it, [open an issue](https://github.com/Wo
 ### Manual
 [Download 'lover' from the latest release](https://github.com/Wolfyxon/lover/releases/latest) or build Lover from source.
 
-Give the `lover` binary execution perms:
+Give the `lover` binary execution permissions:
 ```
 chmod +x path/to/lover
 ```
