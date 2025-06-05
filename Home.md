@@ -7,6 +7,7 @@ Here you can find help on how to use and configure Lover.
 > Make sure you are using the [latest Lover version](https://github.com/Wolfyxon/lover/releases/latest).
 
 ## For newcomers
+- [What is Lover](https://github.com/Wolfyxon/lover/blob/main/README.md)
 - [Getting started](Getting-started)
 - [Using Lover](Using-Lover)
 - [Project configuration](Project-configuration)
