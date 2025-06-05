@@ -1,14 +1,10 @@
 [Check if your OS and CPU architecture is supported](https://github.com/Wolfyxon/lover/#lover-tool).
 If it's not and you're willing to test it, [open an issue](https://github.com/Wolfyxon/lover/issues).
 
-Files:
-- `lover` Linux
-- `lover.exe` Windows
-
 ## Linux (any)
 
 ### Manual
-[Download the latest release](https://github.com/Wolfyxon/lover/releases/latest) or build Lover from source.
+[Download 'lover' from the latest release](https://github.com/Wolfyxon/lover/releases/latest) or build Lover from source.
 
 Give the `lover` binary execution perms:
 ```
@@ -25,7 +21,7 @@ Now you can use the `lover` command system-wide!
 > Some antivirus software (including Windows Defender) may flag Lover as malicious.
 
 ### Manual
-[Download the latest release](https://github.com/Wolfyxon/lover/releases/latest) or build Lover from source.
+[Download 'lover.exe' from the latest release](https://github.com/Wolfyxon/lover/releases/latest) or build Lover from source.
 
 Put `lover.exe` in a folder, **best if empty, or containing other programs you use in the command line**.
 
