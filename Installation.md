@@ -10,9 +10,9 @@ Give the `lover` binary execution permissions:
 ```
 chmod +x path/to/lover
 ```
-Copy it to `/usr/bin` (or any other directory in your `PATH`)
+Move it to `/usr/bin` (or any other directory in your `PATH`)
 ```
-sudo cp path/to/lover /usr/bin/lover
+sudo mv path/to/lover /usr/bin/lover
 ```
 Now you can use the `lover` command system-wide!
 
