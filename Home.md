@@ -8,6 +8,7 @@ Here you can find help on how to use and configure Lover.
 
 ## For newcomers
 - [What is Lover](https://github.com/Wolfyxon/lover/blob/main/README.md)
+- [Installation](Installation)
 - [Getting started](Getting-started)
 - [Using Lover](Using-Lover)
 - [Project configuration](Project-configuration)
