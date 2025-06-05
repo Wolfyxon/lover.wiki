@@ -6,6 +6,7 @@ Files:
 - `lover.exe` Windows
 
 ## Linux (any)
+
 ### Manual
 [Download the latest release](https://github.com/Wolfyxon/lover/releases/latest) or build Lover from source.
 
@@ -20,6 +21,9 @@ sudo cp path/to/lover /usr/bin/lover
 Now you can use the `lover` command system-wide!
 
 ## Windows
+> [!IMPORTANT]
+> Some antivirus software (including Windows Defender) may flag Lover as malicious.
+
 ### Manual
 [Download the latest release](https://github.com/Wolfyxon/lover/releases/latest) or build Lover from source.
 
