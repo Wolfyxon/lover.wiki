@@ -1,4 +1,13 @@
+> [!NOTE]
+> This page is about building Love2D projects using Lover.
+>
+> To build Lover itself, [install Cargo](https://doc.rust-lang.org/cargo/getting-started/installation.html) and run:
+> ```
+> cargo build
+> ```
+
 # Commands
+
 To build your project, run:
 ```
 lover build [platforms...]
