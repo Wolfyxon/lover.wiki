@@ -19,6 +19,8 @@ Now you can use the `lover` command system-wide!
 ## Windows
 > [!IMPORTANT]
 > Some antivirus software (including Windows Defender) may flag Lover as malicious.
+> 
+> If you are not sure about the safety, consider compiling it yourself.
 
 ### Manual
 [Download 'lover.exe' from the latest release](https://github.com/Wolfyxon/lover/releases/latest) or build Lover from source.
