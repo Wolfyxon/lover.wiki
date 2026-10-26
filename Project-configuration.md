@@ -65,7 +65,7 @@ exclude = [
 
 You can also exclude a script from being included in the built game, by adding
 ```
----@lover:ignore
+---@lover:ignoreFile
 ```
 to the top of it.
 
