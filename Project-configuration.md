@@ -45,16 +45,22 @@ icon = "icon.png"
 default = ["love", "win64", "linux"]
 ```
 
-## directories
-`[directories]` stores locations to directories in your project required for Lover to work.
+## paths
+`[paths]` stores locations to directories and files in your project required for Lover to work, as well as their configuration.
 
 - `source`: Game's code with `main.lua`
 - `build`: Temporary build files and exported project.
+- `exclude`: Paths that should be excluded from the build. Glob patterns are supported.
 
 ```toml
 [directories]
 source = "src"
 build = "build"
+exclude = [
+   "temp"
+   "super-secret.txt",
+   "*.bak"
+]
 ```
 
 > [!WARNING]
