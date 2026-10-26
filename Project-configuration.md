@@ -57,11 +57,17 @@ default = ["love", "win64", "linux"]
 source = "src"
 build = "build"
 exclude = [
-   "temp"
+   "temp",
    "super-secret.txt",
    "*.bak"
 ]
 ```
+
+You can also exclude a script from being included in the built game, by adding
+```
+---@lover:ignore
+```
+to the top of it.
 
 > [!WARNING]
 > Never store any files in `build` and absolutely do not set it to your project's directory (for example `.`) or your code might be deleted. 
