@@ -5,12 +5,30 @@
 Project config is stored in `lover.toml` in the root directory of your project.
 Lover uses the [TOML format](https://toml.io/) for configuration files as it's very simple.
 
-## Essential parts
+## Examples
+### Minimal required config
 Your config must always include `name` under `[package]`.
 ```toml
 [package]
 name = "Cool Game"
 ```
+
+### Bigger example
+```toml
+[package]
+name = "EpicGame"
+author = "Epic Person"
+version = "1.0"
+icon = "icon.png"
+
+[paths]
+exclude = ["debug"]
+
+[build]
+default = ["win64", "linux"]
+
+```
+
 
 # Fields
 ## package
@@ -53,7 +71,7 @@ default = ["love", "win64", "linux"]
 - `exclude`: Paths that should be excluded from the build. Glob patterns are supported.
 
 ```toml
-[directories]
+[paths]
 source = "src"
 build = "build"
 exclude = [
